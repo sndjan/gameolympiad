@@ -128,3 +128,13 @@
     @apply bg-background text-foreground;
   }
 }
+
+/* Custom gradient utilities */
+.bg-gradient-radial {
+  background: radial-gradient(
+    circle,
+    var(--tw-gradient-from),
+    var(--tw-gradient-via),
+    var(--tw-gradient-to)
+  );
+}
